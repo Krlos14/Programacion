@@ -1,0 +1,28 @@
+<resources>
+    <!-- Nombre de la app -->
+    <string name="app_name">Super Game Counter</string>
+
+    <!-- LauncherActivity -->
+    <string name="title_launcher">Super Game Counter</string>
+    <string name="username_label">Nombre de usuario</string>
+    <string name="play_button">Jugar</string>
+
+    <!-- MainActivity -->
+    <string name="increase_button">Increase Score</string>
+    <string name="decrease_button">Decrease Score</string>
+    <string name="endgame_button">End Game</string>
+    <string name="score_label">Score</string>
+    <string name="level_label">Level</string>
+    <string name="good_progress">¡Vas en buen camino!</string>
+
+    <!-- EndGameActivity -->
+    <string name="game_over_title">Fin del juego</string>
+    <string name="congrats_message">¡Felicidades, alcanzaste el nivel 10!</string>
+    <string name="game_end_message">Juego terminado. Pulsa el botón para volver a empezar.</string>
+    <string name="final_score">Puntuación final:</string>
+    <string name="final_level">Nivel alcanzado:</string>
+    <string name="send_button">Enviar datos...</string>
+    <string name="send_title">Enviar datos del juego</string>
+    <string name="subject_template">Puntuación del jugador %1$s</string>
+    <string name="body_template">El jugador %1$s ha obtenido una puntuación de %2$d puntos y ha alcanzado el nivel %3$d.</string>
+</resources>
